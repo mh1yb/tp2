@@ -1,0 +1,29 @@
+
+a[href^="tel:"] {
+    color: green;
+    font-weight: bold;
+}
+a[href^="mailto:"] {
+    color: violet;
+}
+a[href$=".pdf"] {
+    color: red;
+}
+a[href*="urgence"] {
+    background-color: yellow;
+}
+[title] {
+    text-decoration: underline dotted;
+}
+[data-etat="critique stock"] {
+    color: pink;
+}
+[data-etat="ferme"] {
+    color: gray;
+}
+[lang|="ar"] {
+    direction: rtl;
+}
+input[type="number"] {
+    border: 2px solid blue;
+}
